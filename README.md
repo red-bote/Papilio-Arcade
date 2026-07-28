@@ -1,5 +1,7 @@
 [Papilio FPGA](http://papilio.cc/index.php?n=Papilio.PapilioArcade) projects ported to Vivado.
 
+If you want to build this project for Papilio Duo, rollback to commit `b44ba18d85d4e697e4` or see [here](https://github.com/neiderm/Papilio-Arcade).
+
 # Basys 3
 
 A new top-level is created to adapt the external I/O for Basys 3 which also includes support for 1-channel sound output to a PMOD AMP2. 
